@@ -1,1 +1,47 @@
+weapons:
+  dash_spear:
+    name: "<gradient:#00f5d4:#00bbf9><bold>Dash Spear</bold></gradient>"
+    cooldown: 5.0
+    power: 1.8
+    upward: 0.45
+  dash_sword:
+    name: "<gradient:#f15bb5:#fee440><bold>Dash Sword</bold></gradient>"
+    cooldown: 5.0
+    power: 1.6
+    upward: 0.4
+  dash_mace:
+    name: "<gradient:#9b5de5:#f15bb5><bold>Dash Mace</bold></gradient>"
+    cooldown: 6.0
+    power: 1.7
+    upward: 0.5
+  saturation_spear:
+    name: "<gradient:#fee440:#ff9f1c><bold>Saturation Spear</bold></gradient>"
+    cooldown: 30.0
+    duration: 30
+    amplifier: 2
+  smash_mace:
+    name: "<gradient:#ff0054:#ffbd00><bold>Smash Mace</bold></gradient>"
+    cooldown: 12.0
+    launch_height: 1.35
+    slam_speed: 2.4
+    aoe_radius: 6.0
+    damage: 10.0
+    knockback: 1.15
+  grapple_hook:
+    name: "<gradient:#00bbf9:#00f5d4><bold>Grapple Hook</bold></gradient>"
+    cooldown: 4.0
+    power: 2.1
+    upward: 0.45
+  vampire_dagger:
+    name: "<gradient:#d90429:#8d0801><bold>Vampire Dagger</bold></gradient>"
+    hits: 10
+    lifesteal: 0.5
+  freeze_axe:
+    name: "<gradient:#90e0ef:#0077b6><bold>Freeze Axe</bold></gradient>"
+    hits: 7
+    duration: 5
+  ghost_sword:
+    name: "<gradient:#adb5bd:#ffffff><bold>Ghost Sword</bold></gradient>"
+    cooldown: 15.0
+    duration: 5
 
