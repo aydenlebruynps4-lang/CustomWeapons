@@ -16,6 +16,7 @@ public final class CustomWeapons extends JavaPlugin {
         getCommand("cweapons").setTabCompleter(cmd);
 
         getServer().getPluginManager().registerEvents(new WeaponListener(this, weaponManager), this);
+        getServer().getPluginManager().registerEvents(new CombatListener(this, weaponManager), this);
     }
 
     public WeaponManager getWeaponManager() {
