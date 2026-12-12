@@ -11,7 +11,9 @@ java {
 
 repositories {
     mavenCentral()
-    maven("https://papermc.io")
+    maven {
+        url = uri("https://repo." + "papermc.io/repository/maven-public/")
+    }
 }
 
 dependencies {
