@@ -10,10 +10,10 @@ java {
 }
 
 repositories {
-    mavenCentral()
     maven {
         url = uri("https://repo." + "papermc.io/repository/maven-public/")
     }
+    mavenCentral()
 }
 
 dependencies {
