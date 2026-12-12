@@ -1,1 +1,13 @@
-
+name: CustomWeapons
+version: 1.0.0
+main: com.custom.weapons.CustomWeapons
+api-version: '1.21.11'
+commands:
+  cweapons:
+    description: Manage and give custom weapons
+    usage: /cweapons <give|set|reload>
+    permission: customweapons.admin
+permissions:
+  customweapons.admin:
+    description: Allows managing and giving custom weapons
+    default: op
