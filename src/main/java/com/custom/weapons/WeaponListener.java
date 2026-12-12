@@ -217,7 +217,10 @@ public class WeaponListener implements Listener {
     }
 
     @EventHandler
-    public void onHit(EntityDamageByEntityEvent event) {
-        if (!(event.getDamager() instanceof Player attacker)) return;
-        if (!(event.getEntity() instanceof LivingEntity target)) return;
-
+    public void onQuit(PlayerQuitEvent event) {
+        UUID uuid = event.getPlayer().getUniqueId();
+        noFallDamage.remove(uuid);
+        activeSmash.remove(uuid);
+        ghostPlayers.remove(uuid);
+    }
+}
